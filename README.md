@@ -15,11 +15,11 @@ Welcome to the **Object Detection with AI** project! This repository contains a 
 
 ## 📁 Project Structure
 
-'''
+```
 Object-Detection-with-Ai/ 
 ├── Object_Detection_with_Ai.ipynb # Main Colab notebook 
 └── README.md # Project documentation
-'''
+```
 
 ---
 
